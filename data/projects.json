@@ -24,6 +24,11 @@
       "name": "Nineone Car Rental Services",
       "studio": "ads",
       "summary": "UGC-style self-drive car rental ads for Nineone Car Rental Services: Xpander GLS 2026 and Kia Sonet LX AT."
+    },
+    "roblox-stories": {
+      "name": "Roblox Stories",
+      "studio": "roblox-stories",
+      "summary": "Roblox-style animated short stories with twists, made with Claude and code and posted to YouTube and Facebook."
     }
   }
 }

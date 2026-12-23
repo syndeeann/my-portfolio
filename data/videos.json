@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": "roblox-stories-never-work-the-night-shift",
+      "studio": "roblox-stories",
+      "project": "roblox-stories",
+      "type": "video",
+      "title": "In This Town, Never Work the Night Shift",
+      "description": "Zoe starts the night shift at Nobald's Burgers with three rules and a statue that moves closer every hour. Then the drive-thru speaker orders her by name.",
+      "published": "2026-12-24",
+      "language": "English",
+      "duration_s": 110,
+      "youtube": "PaHvR-S_Qz8",
+      "facebook": "https://www.facebook.com/reel/29380478524980086/",
+      "poster": "assets/posters/roblox-night-shift.jpg"
+    },
+    {
+      "id": "roblox-stories-every-lie-makes-you-shrink",
+      "studio": "roblox-stories",
+      "project": "roblox-stories",
+      "type": "video",
+      "title": "In This Town, Every Lie Makes You Shrink",
+      "description": "In Milo's town, one lie makes you tiny. So why has the Mayor never shrunk? A giant behind the wall, a missing dad and a very honest dog have the answer.",
+      "published": "2026-12-24",
+      "language": "English",
+      "duration_s": 119,
+      "youtube": "LV6LUPvyDBc",
+      "facebook": "https://www.facebook.com/reel/1081422801633505/",
+      "poster": "assets/posters/roblox-every-lie.jpg"
+    },
+    {
       "id": "nineone-car-rental-nineone-car-rental-christmas-ugc-ad",
       "studio": "ads",
       "project": "nineone-car-rental",
