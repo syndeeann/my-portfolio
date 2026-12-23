@@ -483,13 +483,14 @@
         },
         {
           "title": "Post and update the portfolio",
-          "text": "The story is posted to YouTube Shorts and Facebook, then Chelsea adds it to this page.",
+          "text": "The story is posted to YouTube Shorts, Facebook and Instagram, then Chelsea adds it to this page.",
           "skills": [
             "portfolio-updater"
           ],
           "tools": [
             "YouTube",
-            "Facebook"
+            "Facebook",
+            "Instagram"
           ],
           "tag": "PUBLISH",
           "log": "Posted and added to the portfolio"
