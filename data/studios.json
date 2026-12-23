@@ -133,6 +133,27 @@
       "fonts": "family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800",
       "badge": "SEASON 1",
       "ticker": "EPISODE 1 ★ THE MYSTERIOUS DOLL AT MIDNIGHT ★ EVERY GREAT ADVENTURE STARTS WITH A FRIEND ★"
+    },
+    {
+      "id": "roblox-stories",
+      "name": "Roblox Stories",
+      "tagline": "Blocky animated stories with a twist.",
+      "description": "Roblox-style animated stories with a rule, a twist and a last-second surprise. Written, animated, voiced and scored with Claude and code, using original characters and no video generator. A fan-style series, not affiliated with Roblox.",
+      "path": "roblox-stories/",
+      "kind": "video",
+      "pipeline": "roblox-stories",
+      "icon": "blocks",
+      "keywords": [
+        "roblox",
+        "rblx",
+        "in this town",
+        "blocky"
+      ],
+      "theme": "blocks",
+      "accent": "0, 162, 255",
+      "fonts": "family=Lilita+One&family=Nunito:wght@400;600;700;800;900",
+      "badge": "PLAY NOW",
+      "ticker": "NEW STORY LOADED ■ IN THIS TOWN… ■ WAIT FOR THE TWIST ■ DON'T LOOK AT THE WINDOW ■"
     }
   ]
 }

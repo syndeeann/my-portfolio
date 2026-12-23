@@ -413,6 +413,88 @@
           "log": "Posted and added to the portfolio"
         }
       ]
+    },
+    "roblox-stories": {
+      "title": "Roblox Stories",
+      "intro": "How a blocky story goes from an idea to a posted Short. Every frame is drawn by code, so there are no clips to generate, no credits to spend, and any shot can be fixed on its own.",
+      "steps": [
+        {
+          "title": "Write the story",
+          "text": "Claude writes an original story around one strange rule, then plants the clues that make the twists land.",
+          "tools": [
+            "Claude"
+          ],
+          "tag": "SCRIPT",
+          "log": "Story written with its twists"
+        },
+        {
+          "title": "Record the voices",
+          "text": "Each character gets a different synthetic voice. Every word is timed, so captions and mouths follow the audio.",
+          "tools": [
+            "Kokoro TTS",
+            "Whisper"
+          ],
+          "tag": "VOICES",
+          "log": "Voices recorded and timed"
+        },
+        {
+          "title": "Build the world",
+          "text": "Original blocky characters, faces, streets and rooms are modelled in code. No outside characters, logos or game assets are used.",
+          "tools": [
+            "Three.js"
+          ],
+          "tag": "BUILD",
+          "log": "Characters and sets built"
+        },
+        {
+          "title": "Animate the shots",
+          "text": "Cameras, walks, expressions and effects are set to the timing of the voices, then test frames are checked before the full render.",
+          "tools": [
+            "Three.js"
+          ],
+          "tag": "ANIMATE",
+          "log": "Shots animated and test frames checked"
+        },
+        {
+          "title": "Render and score",
+          "text": "The shots are rendered at 1080 x 1920 and joined. Music and sound effects are made in code and mixed under the voices.",
+          "tools": [
+            "ffmpeg",
+            "Python"
+          ],
+          "tag": "RENDER",
+          "log": "Video rendered and sound mixed"
+        },
+        {
+          "title": "Check the video",
+          "text": "Claude reviews frames from across the video, the loudness and a transcript of the mix, then redoes only the shots that need it.",
+          "tools": [
+            "Claude",
+            "Whisper"
+          ],
+          "tag": "QUALITY",
+          "log": "Frames, sound and transcript checked"
+        },
+        {
+          "title": "Owner approval",
+          "text": "Nothing is published until the owner has seen the finished story and its captions and approved them.",
+          "tag": "APPROVAL",
+          "log": "Approved by the owner"
+        },
+        {
+          "title": "Post and update the portfolio",
+          "text": "The story is posted to YouTube Shorts and Facebook, then Chelsea adds it to this page.",
+          "skills": [
+            "portfolio-updater"
+          ],
+          "tools": [
+            "YouTube",
+            "Facebook"
+          ],
+          "tag": "PUBLISH",
+          "log": "Posted and added to the portfolio"
+        }
+      ]
     }
   }
 }

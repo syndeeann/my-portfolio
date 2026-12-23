@@ -107,7 +107,8 @@
     'kids/': 'kids',
     'apps/': 'apps',
     'studio/kwento-kilabot.html': 'kwento_kilabot',
-    'mia-rosie/': 'mia_rosie'
+    'mia-rosie/': 'mia_rosie',
+    'roblox-stories/': 'roblox_stories'
   };
   /* portfolio-updater:studios:end */
   var studioOf = function (href) {
