@@ -108,7 +108,8 @@
     'apps/': 'apps',
     'studio/kwento-kilabot.html': 'kwento_kilabot',
     'mia-rosie/': 'mia_rosie',
-    'roblox-stories/': 'roblox_stories'
+    'roblox-stories/': 'roblox_stories',
+    'pinoy-stories/': 'pinoy_stories'
   };
   /* portfolio-updater:studios:end */
   var studioOf = function (href) {
