@@ -154,6 +154,28 @@
       "fonts": "family=Lilita+One&family=Nunito:wght@400;600;700;800;900",
       "badge": "PLAY NOW",
       "ticker": "NEW STORY LOADED ■ IN THIS TOWN… ■ WAIT FOR THE TWIST ■ DON'T LOOK AT THE WINDOW ■"
+    },
+    {
+      "id": "pinoy-stories",
+      "name": "Pinoy Stories",
+      "tagline": "Tagalog animated dramas about family.",
+      "description": "Original Tagalog animated stories about family, sacrifice and coming home. Written, drawn, animated and scored with Claude and code, with Filipino AI voices from Descript and no video generator.",
+      "path": "pinoy-stories/",
+      "kind": "video",
+      "pipeline": "pinoy-stories",
+      "icon": "jeepney",
+      "keywords": [
+        "pinoy",
+        "tagalog drama",
+        "pinoy animation",
+        "jeepney",
+        "pamilya"
+      ],
+      "theme": "jeepney",
+      "accent": "255, 159, 64",
+      "fonts": "family=Lobster&family=Baloo+2:wght@400;600;700;800",
+      "badge": "SAKAY NA",
+      "ticker": "BAGONG KUWENTO ★ MAY NAKAUPO NA ★ BAYAD PO ★ PARA PO SA TABI ★ UMUWI KA NA ★"
     }
   ]
 }

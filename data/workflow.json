@@ -496,6 +496,89 @@
           "log": "Posted and added to the portfolio"
         }
       ]
+    },
+    "pinoy-stories": {
+      "title": "Pinoy Stories",
+      "intro": "How a Tagalog drama goes from an idea to a posted video. Every frame is drawn by code, so any scene can be fixed on its own without generating new clips.",
+      "steps": [
+        {
+          "title": "Write the story",
+          "text": "Claude writes an original Tagalog drama about family, then plants the small details that pay off at the end.",
+          "tools": [
+            "Claude"
+          ],
+          "tag": "SCRIPT",
+          "log": "Tagalog story written"
+        },
+        {
+          "title": "Record the voices",
+          "text": "Each character gets a Filipino AI voice in Descript. Every word is then timed, so mouths and captions follow the audio.",
+          "tools": [
+            "Descript",
+            "Whisper"
+          ],
+          "tag": "VOICES",
+          "log": "Voices recorded and timed"
+        },
+        {
+          "title": "Draw the cast and places",
+          "text": "Original paper cut-out characters, the jeepney, streets and homes are drawn in code, with the same character shown at different ages.",
+          "tools": [
+            "Node canvas"
+          ],
+          "tag": "BUILD",
+          "log": "Characters and places drawn"
+        },
+        {
+          "title": "Animate the scenes",
+          "text": "Each scene is keyed to the words being spoken. Stills from every scene are checked before the full render.",
+          "tools": [
+            "Node canvas"
+          ],
+          "tag": "ANIMATE",
+          "log": "Scenes animated and stills checked"
+        },
+        {
+          "title": "Render and score",
+          "text": "The video is rendered at 1080 x 1920. Music and sound effects are made in code and mixed under the voices.",
+          "tools": [
+            "ffmpeg",
+            "Python"
+          ],
+          "tag": "RENDER",
+          "log": "Video rendered and sound mixed"
+        },
+        {
+          "title": "Check the video",
+          "text": "Claude reviews frames from across the video, the loudness and a transcript of the mix, then redoes only the scenes that need it.",
+          "tools": [
+            "Claude",
+            "Whisper"
+          ],
+          "tag": "QUALITY",
+          "log": "Frames, sound and transcript checked"
+        },
+        {
+          "title": "Owner approval",
+          "text": "Nothing is published until the owner has seen the finished story and approved it.",
+          "tag": "APPROVAL",
+          "log": "Approved by the owner"
+        },
+        {
+          "title": "Post and update the portfolio",
+          "text": "The story is posted to YouTube, Facebook and Instagram, then Chelsea adds it to this page.",
+          "skills": [
+            "portfolio-updater"
+          ],
+          "tools": [
+            "YouTube",
+            "Facebook",
+            "Instagram"
+          ],
+          "tag": "PUBLISH",
+          "log": "Posted and added to the portfolio"
+        }
+      ]
     }
   }
 }
