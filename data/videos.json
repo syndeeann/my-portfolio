@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "pinoy-stories-pito-ang-plato",
+      "studio": "pinoy-stories",
+      "project": "pinoy-stories",
+      "type": "video",
+      "title": "Pito ang Plato",
+      "description": "Six people live in the house, but Lola sets seven plates every night. When Buboy hides the seventh, something knocks and asks if they have eaten. By morning, his brother is gone and nobody remembers him.",
+      "published": "2026-12-28",
+      "language": "Tagalog",
+      "duration_s": 263,
+      "youtube": "sc2bmWNYBuk",
+      "facebook": "https://www.facebook.com/reel/1160676966758867/",
+      "instagram": "https://www.instagram.com/syndee.aistudio/reel/DheJRqbOxlh/",
+      "poster": "assets/posters/pinoy-pito-ang-plato.jpg"
+    },
+    {
       "id": "roblox-stories-best-friend-countdown",
       "studio": "roblox-stories",
       "project": "roblox-stories",
