@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "pinoy-stories-rented-fake-family",
+      "studio": "pinoy-stories",
+      "project": "pinoy-stories",
+      "type": "video",
+      "title": "I Rented a Fake Family",
+      "description": "A scholar rents two actors to be her parents at graduation. Then she gets a text: her dad can't make it today. So who is standing next to her?",
+      "published": "2026-12-28",
+      "language": "English",
+      "duration_s": 426,
+      "youtube": "Kvx8udbfHBk",
+      "facebook": "https://www.facebook.com/reel/1569502125281997/",
+      "instagram": "https://www.instagram.com/syndee.aistudio/reel/DhfpTB1OzbU/",
+      "poster": "assets/posters/pinoy-rented-fake-family.jpg"
+    },
+    {
       "id": "pinoy-stories-pito-ang-plato",
       "studio": "pinoy-stories",
       "project": "pinoy-stories",
