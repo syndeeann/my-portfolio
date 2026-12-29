@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "mamaya-na-nay",
+      "studio": "pinoy-stories",
+      "project": "pinoy-stories",
+      "type": "video",
+      "title": "Mamaya Na, Nay",
+      "description": "Every night at eight, his mother calls from Hong Kong, and every night he says \"later, Nay.\" Then one night the phone doesn't ring. An original Tagalog animated story about an OFW mother and her son, drawn and animated entirely in code.",
+      "published": "2026-12-30",
+      "language": "Tagalog",
+      "duration_s": 357,
+      "youtube": "nhy_Noql5S8",
+      "facebook": "https://www.facebook.com/reel/2359347651520391",
+      "instagram": "https://www.instagram.com/syndee.aistudio/reel/DhilVj2uQZ_/",
+      "poster": "assets/posters/mamaya-na-nay.jpg"
+    },
+    {
       "id": "pinoy-stories-rented-fake-family",
       "studio": "pinoy-stories",
       "project": "pinoy-stories",
