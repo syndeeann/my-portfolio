@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "si-bukas",
+      "studio": "pinoy-stories",
+      "project": "pinoy-stories",
+      "type": "video",
+      "title": "Si Bukas",
+      "description": "Pipo passes everything he doesn't want to do to \"Bukas\" (Tomorrow). Then one night Tomorrow knocks, tired and carrying all of it. An original Tagalog stickman story about putting things off, drawn and animated entirely in code.",
+      "published": "2027-01-02",
+      "language": "Tagalog",
+      "duration_s": 61,
+      "youtube": "QPreARl5-3w",
+      "facebook": "https://www.facebook.com/reel/1912197896645282",
+      "instagram": "https://www.instagram.com/syndee.aistudio/reel/DhquFBkuHJU/",
+      "poster": "assets/posters/si-bukas.jpg"
+    },
+    {
       "id": "mamaya-na-nay",
       "studio": "pinoy-stories",
       "project": "pinoy-stories",
